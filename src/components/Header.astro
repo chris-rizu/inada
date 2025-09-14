@@ -1,0 +1,217 @@
+---
+
+---
+
+<style>
+  :root {
+    /* ブランドカラー変数 */
+    --brand-blue: #1a9de9;
+    --brand-yellow: #f4cd8a;
+    --brand-green: #05ad6d;
+    --brand-pink: #f06292;
+    --brand-coral: #ff7700;
+    --brand-sky: #edfafd;
+    --brand-yellow-soft: #fffaf6;
+    --brand-sky: #f3faff;
+
+    /* 文字カラー変数 */
+    --ink-base: #324150;
+    --ink-soft: #5f7185;
+    --ink-hard: #223040;
+  }
+
+  /* 背景色クラス */
+  .bg-brand-sky {
+    background-color: var(--brand-sky) !important;
+  }
+  .bg-brand-blue {
+    background-color: var(--brand-blue) !important;
+  }
+  .bg-brand-coral {
+    background-color: var(--brand-coral) !important;
+  }
+  .bg-brand-green {
+    background-color: var(--brand-green) !important;
+  }
+  .bg-brand-pink {
+    background-color: var(--brand-pink) !important;
+  }
+  .bg-brand-yellow {
+    background-color: var(--brand-yellow) !important;
+  }
+
+  /* 文字色クラス */
+  .text-brand-green {
+    color: var(--brand-green) !important;
+  }
+  .text-ink-base {
+    color: var(--ink-base) !important;
+  }
+  .text-ink-soft {
+    color: var(--ink-soft) !important;
+  }
+  .text-ink-hard {
+    color: var(--ink-hard) !important;
+  }
+</style>
+<!-- ヘッダー全体 -->
+<header class="bg-brand-sky">
+  <div class="container mx-auto px-8 py-16">
+    <!-- py-4 → py-8 で上下に広く -->
+    <div class="flex items-center justify-between">
+      <!-- 左カラム：ロゴ＋タイトル -->
+      <div class="flex flex-col items-center w-auto">
+        <!-- 上段：小児科のテキスト -->
+        <div class="flex justify-center w-auto mb-2">
+          <!-- mb-1 → mb-2 で余白拡大 -->
+          <span class="text-3xl font-bold text-ink-base">稲田小児科</span>
+          <!-- text-2xl → text-3xl -->
+        </div>
+
+        <!-- 中段：円形アイコン「いなだ」＋タイトル -->
+        <div class="flex items-center justify-center space-x-2 w-auto">
+          <!-- space-x-0 → space-x-2 -->
+          <!-- 丸いアイコン：い -->
+          <div
+            class="w-16 h-16 bg-brand-coral rounded-full flex items-center justify-center"
+          >
+            <!-- w-12 h-12 → w-16 h-16 -->
+            <span class="text-white font-bold text-3xl">い</span>
+            <!-- text-2xl → text-3xl -->
+          </div>
+          <!-- 丸いアイコン：な -->
+          <div
+            class="w-16 h-16 bg-brand-green rounded-full flex items-center justify-center"
+          >
+            <span class="text-white font-bold text-3xl">な</span>
+          </div>
+          <!-- 丸いアイコン：だ -->
+          <div
+            class="w-16 h-16 bg-brand-blue rounded-full flex items-center justify-center"
+          >
+            <span class="text-white font-bold text-3xl">だ</span>
+          </div>
+          <!-- 横の「し ょ う に か」 -->
+          <div>
+            <h1 class="text-3xl font-bold text-ink-base">し ょ う に か</h1>
+            <!-- text-2xl → text-3xl -->
+          </div>
+        </div>
+
+        <!-- 下段：英語表記 -->
+        <div class="flex justify-center w-full mb-2">
+          <!-- mb-1 → mb-2 -->
+          <span class="text-2xl font-normal text-brand-coral tracking-widest"
+            >I</span
+          >
+          <span class="text-2xl font-normal text-ink-base tracking-widest">
+            N A D A⠀</span
+          >
+          <span class="text-2xl font-normal text-brand-blue tracking-widest"
+            >P</span
+          >
+          <span class="text-2xl font-normal text-ink-base tracking-widest">
+            E D I A T R I C</span
+          >
+          <span class="text-2xl font-normal text-brand-green tracking-widest"
+            >S</span
+          >
+        </div>
+      </div>
+
+      <!-- 右カラム：ナビゲーション -->
+      <div class="hidden md:flex items-center space-x-8">
+        <nav class="flex space-x-8" aria-label="グローバルナビ">
+          <!-- ホーム -->
+          <div class="flex flex-col items-center w-auto">
+            <a
+              href="/"
+              class="text-ink-hard hover:text-ink-base transition-colors"
+              >ホーム</a
+            >
+            <a
+              href="/"
+              class="text-brand-green transition-colors text-xs mt-[-2px]"
+              >ホーム</a
+            >
+          </div>
+          <!-- 診療案内 -->
+          <div class="flex flex-col items-center w-auto">
+            <a
+              href="/"
+              class="text-ink-hard hover:text-ink-base transition-colors"
+              >診療案内</a
+            >
+            <a
+              href="/"
+              class="text-brand-green transition-colors text-xs mt-[-2px]"
+              >診療案内</a
+            >
+          </div>
+          <!-- アクセス -->
+          <div class="flex flex-col items-center w-auto">
+            <a
+              href="/"
+              class="text-ink-hard hover:text-ink-base transition-colors"
+              >アクセス</a
+            >
+            <a
+              href="/"
+              class="text-brand-green transition-colors text-xs mt-[-2px]"
+              >アクセス</a
+            >
+          </div>
+          <!-- お問い合わせ -->
+          <div class="flex flex-col items-center w-auto">
+            <a
+              href="/"
+              class="text-ink-hard hover:text-ink-base transition-colors"
+              >お問い合わせ</a
+            >
+            <a
+              href="/"
+              class="text-brand-green transition-colors text-xs mt-[-2px]"
+              >お問い合わせ</a
+            >
+          </div>
+        </nav>
+
+        <!-- 右端：住所・電話番号・アクセス情報（画像②寄せ） -->
+        <div class="hidden md:flex items-center space-x-4">
+          <nav class="flex space-x-8" aria-label="グローバルナビ"></nav>
+
+          <!-- カード全体を中央揃え -->
+          <div class="flex flex-col items-center">
+            <a
+              href="tel:+81-44-944-3828"
+              class="bg-brand-yellow text-ink-hard rounded-[20px] md:rounded-[24px] shadow-lg px-6 py-4 md:px-8 md:py-5
+             text-center inline-flex flex-col items-center w-[260px] md:w-[300px]"
+            >
+              <!-- 細い住所（1行で収める・詰め気味の字間） -->
+              <span
+                class="block text-[10px] md:text-sm tracking-[0.2em] whitespace-nowrap"
+              >
+                川崎市多摩区菅北浦２−２−２４
+              </span>
+
+              <!-- 電話番号（大きく・字間広め） -->
+              <span
+                class="block font-extrabold text-2xl md:text-3xl leading-tight mt-1 md:mt-2"
+              >
+                044-944-3828
+              </span>
+
+              <!-- 駅情報のオレンジ丸ピル（少し余白を空けて下に） -->
+              <span
+                class="mt-3 md:mt-4 inline-flex items-center bg-brand-coral text-white text-xs md:text-sm font-bold
+               px-4 md:px-5 py-1.5 md:py-2 rounded-full shadow-sm"
+              >
+                ＪＲ稲田堤駅から徒歩５分
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

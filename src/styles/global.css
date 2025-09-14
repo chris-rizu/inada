@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+  :root {
+    /* ブランドカラー変数 */
+    --brand-blue: #1a9de9;
+    --brand-yellow: #f4cd8a;
+    --brand-green: #05ad6d;
+    --brand-pink: #f06292;
+    --brand-coral: #ff7700;
+    --brand-sky: #edfafd;
+
+    /* 文字カラー変数 */
+    --ink-base: #324150;
+    --ink-soft: #5f7185;
+    --ink-hard: #223040;
+  }
+
+  /* 背景色クラス */
+  .bg-brand-sky {
+    background-color: var(--brand-sky) !important;
+  }
+  .bg-brand-blue {
+    background-color: var(--brand-blue) !important;
+  }
+  .bg-brand-coral {
+    background-color: var(--brand-coral) !important;
+  }
+  .bg-brand-green {
+    background-color: var(--brand-green) !important;
+  }
+  .bg-brand-pink {
+    background-color: var(--brand-pink) !important;
+  }
+  .bg-brand-yellow {
+    background-color: var(--brand-yellow) !important;
+  }
+
+  /* 文字色クラス */
+  .text-brand-green {
+    color: var(--brand-green) !important;
+  }
+  .text-ink-base {
+    color: var(--ink-base) !important;
+  }
+  .text-ink-soft {
+    color: var(--ink-soft) !important;
+  }
+  .text-ink-hard {
+    color: var(--ink-hard) !important;
+  }

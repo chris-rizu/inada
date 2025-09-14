@@ -1,0 +1,122 @@
+---
+import Layout from '../layouts/Layout.astro'; // 共通レイアウトを読み込み
+import Header from '../components/Header.astro'; // ヘッダー（グローバルナビ等）
+import Hero from '../components/Hero.astro'; // ヒーロー（キービジュアル）
+import Footer from '../components/Footer.astro'; // フッター
+---
+
+<style>
+  :root {
+    /* ブランドカラー変数 */
+    --brand-blue: #1a9de9;
+    --brand-yellow: #f4cd8a;
+    --brand-green: #05ad6d;
+    --brand-pink: #f06292;
+    --brand-coral: #ff7700;
+    --brand-sky: #edfafd;
+
+    /* 文字カラー変数 */
+    --ink-base: #324150;
+    --ink-soft: #5f7185;
+    --ink-hard: #223040;
+  }
+
+  /* 背景色クラス */
+  .bg-brand-sky {
+    background-color: var(--brand-sky) !important;
+  }
+  .bg-brand-blue {
+    background-color: var(--brand-blue) !important;
+  }
+  .bg-brand-coral {
+    background-color: var(--brand-coral) !important;
+  }
+  .bg-brand-green {
+    background-color: var(--brand-green) !important;
+  }
+  .bg-brand-pink {
+    background-color: var(--brand-pink) !important;
+  }
+  .bg-brand-yellow {
+    background-color: var(--brand-yellow) !important;
+  }
+
+  /* 文字色クラス */
+  .text-brand-green {
+    color: var(--brand-green) !important;
+  }
+  .text-ink-base {
+    color: var(--ink-base) !important;
+  }
+  .text-ink-soft {
+    color: var(--ink-soft) !important;
+  }
+  .text-ink-hard {
+    color: var(--ink-hard) !important;
+  }
+</style>
+
+
+<!-- ページ全体を共通レイアウトで包む。title は <head> 等に反映される -->
+<Layout title="稲田小児科クリニック">
+  <!-- サイト共通のヘッダーを表示 -->
+  <Header />
+  <!-- ファーストビュー（ヒーロー）を表示 -->
+  <Hero />
+
+  <!-- メインコンテンツ領域。中央寄せ＋左右/上下余白 -->
+  <main class="container mx-auto px-4 py-8">
+    <!-- ================= 診療案内 ================= -->
+    <section class="mb-16">
+      <!-- セクション見出し：大きめ太字・中央寄せ -->
+      <h2 class="text-3xl font-bold text-ink-base mb-8 text-center">
+        診療案内
+      </h2>
+      <!-- カードをグリッド配置：モバイル1列→mdで3列、要素間8のギャップ -->
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- カード1：一般小児科。薄い青背景＋角丸＋内側余白 -->
+        <div class="bg-brand-blue/10 p-6 rounded-bubble">
+          <h3 class="text-xl font-bold text-ink-base mb-4">一般小児科</h3>
+          <p class="text-ink-soft">
+            風邪、発熱、腹痛など、お子様の体調不良全般に対応いたします。
+          </p>
+        </div>
+        <!-- カード2：予防接種 -->
+        <div class="bg-brand-green/10 p-6 rounded-bubble">
+          <h3 class="text-xl font-bold text-ink-base mb-4">予防接種</h3>
+          <p class="text-ink-soft">
+            定期予防接種から任意接種まで、スケジュール管理もサポートします。
+          </p>
+        </div>
+        <!-- カード3：健康診断 -->
+        <div class="bg-brand-pink/10 p-6 rounded-bubble">
+          <h3 class="text-xl font-bold text-ink-base mb-4">健康診断</h3>
+          <p class="text-ink-soft">
+            乳幼児健診、学校健診など、お子様の成長をサポートします。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= アクセス（情報カード） ================= -->
+    <section class="text-center">
+      <h2 class="text-3xl font-bold text-ink-base mb-8">アクセス</h2>
+      <!-- 薄グレー背景の情報カード。住所と連絡先を掲載 -->
+      <div class="bg-gray-50 p-8 rounded-bubble">
+        <p class="text-ink-base mb-4">
+          〒123-4567<br />
+          東京都○○区○○町1-2-3
+        </p>
+        <p class="text-ink-soft">
+          電話: 03-1234-5678<br />
+          診療時間: 平日 9:00-12:00 / 14:00-18:00
+        </p>
+      </div>
+    </section>
+
+  
+  </main>
+
+  <!-- 共通フッターを出力 -->
+  <Footer />
+</Layout>

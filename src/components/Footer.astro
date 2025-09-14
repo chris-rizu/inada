@@ -1,0 +1,236 @@
+---
+/* フッター：3カラム情報＋コピーライト。配色はブランドを踏襲 */
+---
+
+<footer>
+  <div class="container mx-auto px-4 py-8">
+    <!-- ================= 画像4枚横並び ================= -->
+    <!-- 画像群コンテナ：横並びフレックス。各画像は等幅で高さ24固定、トリミングで揃える -->
+    <div class="mx-auto mb-8 flex w-full">
+      <!-- 画像1。ファイル名にスペースがあるため %20 でURLエンコードされている点に注意 -->
+      <img
+        src="/time%20tabel.png"
+        alt="診療時間画像"
+        class="flex-1 h-34 object-cover rounded-lg"
+      />
+      <!-- 画像2 -->
+      <img
+        src="/images/access2.jpg"
+        alt="アクセス画像2"
+        class="flex-1 h-34 object-cover rounded-lg"
+      />
+      <!-- 画像3 -->
+      <img
+        src="/images/access3.jpg"
+        alt="アクセス画像3"
+        class="flex-1 h-34 object-cover rounded-lg"
+      />
+      <!-- 画像4 -->
+      <img
+        src="/images/access4.jpg"
+        alt="アクセス画像4"
+        class="flex-1 h-34 object-cover rounded-lg"
+      />
+    </div>
+
+    <!-- ================= Google Map 埋め込み ================= -->
+    <!-- 内部リンク用 ID と汎用クラス。地図は iframe の embed を使用 -->
+    <section id="access" class="access">
+      <div class="container">
+        <iframe
+          class="map"
+          src="https://www.google.com/maps?q=稲田小児科+川崎市多摩区菅北浦2-2-24&hl=ja&z=18&output=embed"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Google Map"
+          style="width:100%;height:350px;"></iframe>
+      </div>
+    </section>
+    <!-- ================= 診療時間（表＋備考） ================= -->
+    <!-- 簡易な上余白（必要ならユーティリティクラスへ移行推奨） -->
+    <div style="margin-top:30px;"></div>
+
+    <!-- 説明見出しを aria-labelledby で関連付け。左右2カラムは md 以上で適用 -->
+    <section
+      class="container mx-auto px-4 mb-20"
+      aria-labelledby="hours-heading"
+    >
+      <div class="grid md:grid-cols-2 gap-10 items-start">
+        <!-- 左：ロゴ＋英字表記＋住所/TEL。モバイル中央→mdで左揃え -->
+        <div class="flex flex-col items-center md:items-start">
+          <h2
+            id="hours-heading"
+            class="text-xl md:text-2xl font-bold text-ink-base mb-3"
+          >
+            稲田小児科
+          </h2>
+
+          <!-- ブランディング：丸バッジ3つ＋タイトル（字間広め） -->
+          <div class="flex items-center mb-4">
+            <div
+              class="w-12 h-12 rounded-full bg-[#ff7700] flex items-center justify-center text-white font-bold text-2xl mr-2"
+            >
+              い
+            </div>
+            <div
+              class="w-12 h-12 rounded-full bg-[#05ad6d] flex items-center justify-center text-white font-bold text-2xl mr-2"
+            >
+              な
+            </div>
+            <div
+              class="w-12 h-12 rounded-full bg-[#1a9de9] flex items-center justify-center text-white font-bold text-2xl mr-3"
+            >
+              だ
+            </div>
+            <div
+              class="text-3xl md:text-4xl font-bold text-ink-base tracking-widest"
+            >
+              し ょ う に か
+            </div>
+          </div>
+
+          <!-- 英字表記（I / P / S を部分カラー強調） -->
+          <div
+            class="text-xl md:text-2xl font-normal tracking-[0.35em] text-ink-base mb-6"
+          >
+            <span class="text-[#f06292]">I</span>NADA&nbsp;<span
+              class="text-[#1a9de9]">P</span
+            >EDIATRIC<span class="text-[#05ad6d]">S</span>
+          </div>
+
+          <!-- 住所と電話（字間広め、モバイル中央→md左揃え） -->
+          <p
+            class="text-ink-soft tracking-[0.35em] text-sm md:text-base mb-2 text-center md:text-left"
+          >
+            川崎市多摩区菅北浦２−２−２４
+          </p>
+          <p class="text-ink-base tracking-[0.35em] text-sm md:text-base">
+            TEL：０４４−９４４−３８２８
+          </p>
+        </div>
+
+        <!-- 右：診療時間表（テーブル）。カード外枠＋影＋ボーダー -->
+        <div
+          class="justify-self-center md:justify-self-end w-full max-w-[560px]"
+        >
+          <div
+            class="bg-white rounded-2xl shadow-md overflow-hidden border border-sky-200"
+          >
+            <!-- テーブル：固定レイアウト。colgroup で1列目を120px固定、残り7列は自動 -->
+            <table class="w-full table-fixed text-center border-collapse">
+              <colgroup>
+                <col style="width: 120px;" />
+                <col span="7" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <!-- 先頭ヘッダー：時間帯ラベル。最小幅120pxを担保 -->
+                  <th
+                    class="bg-sky-400 text-white font-bold p-3"
+                    style="min-width:120px;">診療時間</th
+                  >
+                  <th class="bg-sky-400 text-white font-bold p-3">月</th>
+                  <th class="bg-sky-400 text-white font-bold p-3">火</th>
+                  <th class="bg-sky-400 text-white font-bold p-3">水</th>
+                  <th class="bg-sky-400 text-white font-bold p-3">木</th>
+                  <th class="bg-sky-400 text-white font-bold p-3">金</th>
+                  <th class="bg-sky-400 text-white font-bold p-3">土</th>
+                  <th class="bg-sky-400 text-white font-bold p-3">日</th>
+                </tr>
+              </thead>
+              <tbody class="text-ink-base">
+                <!-- 午前の行：8:45〜12:00 -->
+                <tr>
+                  <th
+                    class="border border-sky-300 p-4 align-middle"
+                    style="min-width:120px;"
+                  >
+                    <div class="text-sky-600 font-semibold">8:45</div>
+                    <div class="text-sky-400 leading-none">〜</div>
+                    <div class="text-sky-600 font-semibold">12:00</div>
+                  </th>
+                  <td class="border border-sky-300 p-4 text-sky-600 text-xl"
+                    >○</td
+                  >
+                  <td class="border border-sky-300 p-4 text-sky-600 text-xl"
+                    >○</td
+                  >
+                  <td class="border border-sky-300 p-4 text-sky-600 text-xl"
+                    >○</td
+                  >
+                  <td class="border border-sky-300 p-4 text-sky-600 text-xl"
+                    >○</td
+                  >
+                  <td class="border border-sky-300 p-4 text-sky-600 text-xl"
+                    >○</td
+                  >
+                  <td class="border border-sky-300 p-4 text-sky-600 text-xl"
+                    >△</td
+                  >
+                  <td class="border border-sky-300 p-4 text-slate-400 text-xl"
+                    >／</td
+                  >
+                </tr>
+                <!-- 午後の行：14:15〜17:30 -->
+                <tr>
+                  <th class="border border-sky-300 p-4 align-middle">
+                    <div class="text-sky-600 font-semibold">14:15</div>
+                    <div class="text-sky-400 leading-none">〜</div>
+                    <div class="text-sky-600 font-semibold">17:30</div>
+                  </th>
+                  <td class="border border-sky-300 p-4 text-sky-600 text-xl"
+                    >○</td
+                  >
+                  <td class="border border-sky-300 p-4 text-sky-600 text-xl"
+                    >○</td
+                  >
+                  <td class="border border-sky-300 p-4 text-sky-600 text-xl"
+                    >○</td
+                  >
+                  <td class="border border-sky-300 p-4 text-sky-600 text-xl"
+                    >○</td
+                  >
+                  <td class="border border-sky-300 p-4 text-sky-600 text-xl"
+                    >○</td
+                  >
+                  <td class="border border-sky-300 p-4 text-slate-400 text-xl"
+                    >／</td
+                  >
+                  <td class="border border-sky-300 p-4 text-slate-400 text-xl"
+                    >／</td
+                  >
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- 備考：休診日／専用枠／受付時間の注意書き -->
+          <ul class="mt-5 text-ink-base text-sm leading-7 tracking-[0.2em]">
+            <li>休診日：日曜・祝日</li>
+            <li>
+              予防接種・健康診断専用枠：<br />
+              ・月 14:00〜14:30　☆<br />
+              ・火 14:00〜15:00　☆<br />
+              ・木 14:00〜15:00　☆
+            </li>
+            <li>
+              受付終了は診療時間の <span class="font-bold">15分前</span> です。
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- フッター下部：背景色（ブランドブルーの淡色）と余白 -->
+  <div class="bg-[#1a9de9]/10 mt-20">
+    <!-- レイアウト用コンテナ。左右余白(px)、上下余白(py)をレスポンシブで調整 -->
+    <div class="container mx-auto px-4"></div>
+    <!-- 上部に細いグレーの線（区切り）、余白、中央揃えテキスト -->
+    <div class="border-t border-gray-200 mt-8 pt-4 text-center">
+      <!-- コピーライト表記。小さめ文字、ブランドのサブカラー -->
+      <p class="text-sm text-[#5f7185]">&copy; 2024 稲田小児科クリニック</p>
+    </div>
+  </div>
+</footer>
